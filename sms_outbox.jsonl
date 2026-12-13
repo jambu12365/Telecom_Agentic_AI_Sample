@@ -1,0 +1,4 @@
+{"timestamp": "2026-12-12T21:06:21", "phone": "+919876543210", "alert_type": "USAGE", "message": "Hi Arun, you have used 92.0% of your data. Consider a top-up."}
+{"timestamp": "2026-12-14T00:05:49", "phone": "+919876543210", "alert_type": "USAGE", "message": "Hi Jambugeswari, you're at 92% of your 100GB limit. Please manage your usage to avoid extra charges!"}
+{"timestamp": "2026-12-14T00:10:23", "phone": "+919812345678", "alert_type": "USAGE", "message": "Hi Ashok, your data usage is at 24%. You are well within your limit of 50GB!"}
+{"timestamp": "2026-12-14T00:11:41", "phone": "+919876543210", "alert_type": "USAGE", "message": "Hi Jambugeswari! You're at 92% of your 100GB data limit. Please manage your usage accordingly."}
